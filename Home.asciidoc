@@ -1,4 +1,9 @@
+= Excelenium - User Manual 
 :toc:
+:experimental: true
+:icons: font
+:imagesdir: https://github.com/teamnexus-in/excelenium/blob/master/docs/manual/asciidoc/images/
+
 == Introduction and Features
 
 This is the manual about ```excelenium```, an automation tool that enables automation testing of web applications using spreadsheet. It uses the popular Selenium WebDriver for automation. Unlike the regular Selenium Scripts which are run as JUnit test cases, this script is prepared using a spreadsheet in a web-based UI. ```excelenium``` provides an array of features that would speed up automation script writing as there is no need for any knowledge in programming or JUnit. ```excelenium``` can execute automation tests on Google Chrome, Mozilla Firefox, Microsoft Edge, Opera and Safari browsers.
@@ -35,7 +40,6 @@ The prerequisites are
 [NOTE]
 Microsoft Edge  driver is applicable for version above 18 that use the Chromium Engine. For others please read the notes in the link above for Microsoft Edge
 
-:imagesdir: ./images
 
 == Building and Running excelenium
 
@@ -60,11 +64,7 @@ java -jar excelenium-0.0.1-SNAPSHOT.jar
 
 This will open the browser with the following UI
 
-image::https://github.com/teamnexus-in/excelenium/blob/master/docs/manual/asciidoc/images/excelenium-home.png[Excelenium Home]
-
-:imagesdir: ./images
-:experimental: true
-:icons: font
+image::excelenium-home.png[]
 
 == Creating and Running the Suite
 
@@ -637,10 +637,6 @@ Each browser will have a separate log file in its name along with the timestamp.
 Also, the screenshots captured during the execution of the suite will be stored in the screens folder in the directory where the ```excelenium``` jar file is executed from.
 
 Moreover the screenshots will be named based on the browser it is executed. For example, if the suite is executed on Mozilla Firefox, the name firefox will be appended along with the timestamp to the screenshot file name.
-
-:imagesdir: ./images
-:experimental: true
-:icons: font
 
 == Save and Load Suite
 
